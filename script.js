@@ -35,8 +35,7 @@ searchBtn.addEventListener("click", () => {
 // FUNCTION TO FETCH WEATHER DATA
 async function getWeather(city) {
     try {
-        const url = `https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${city}`;
-
+        const url = `/api/weather?q=${encodeURIComponent(city)}`;
 
         const response = await fetch(url)
 
